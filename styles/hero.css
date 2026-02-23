@@ -1,0 +1,83 @@
+.hero {
+    height: 60vh;
+    width: 100%;
+    background: linear-gradient(45deg, rgb(97, 97, 207), rgb(255, 255, 255));
+    color: rgb(255, 255, 255);
+    text-align: center;
+
+}
+
+.herotext {
+    height: 40vh;
+    width:60%;
+    text-align: center;
+    margin-left:21%;
+
+    justify-content: center;
+    align-content: center;
+
+}
+
+
+
+
+
+.heroheading {
+    color: rgb(255, 255, 255);
+    transition: all 2s ease-in-out;
+    font-size: 50px;
+}
+
+.heroheading:hover {
+    color: rgb(125, 220, 255);
+}
+
+
+
+.heroprag {
+    font-size: 15px;
+    color: rgb(255, 255, 255);
+    transition: all 2s ease-in-out;
+}
+
+.heroprag:hover {
+    color: rgb(125, 220, 255);
+}
+
+/* .herobutton {
+    height: 20vh;
+}
+
+.herobtn {
+    border-radius: 17px;
+    border: none;
+    padding: 15px;
+    background-color: skyblue;
+    color: rgb(255, 255, 255);
+    transition: all 1s ease-in-out;
+
+}
+ */
+
+
+ .herobutton{
+    height: 25%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+ }
+
+ .herobtn{
+    padding: 10px 30px;
+    border: 1px rgb(255, 255, 255) solid;
+    border-radius: 20px;
+    background-color: transparent;
+    color: white;
+    font-weight: bold;
+    margin-top: 5px;
+ }
+ .herobtn:hover{
+    background-color: rgb(55, 156, 55);
+ }

@@ -1,0 +1,62 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            height: 70px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            justify-content: space-between;
+            background-color: rgb(161, 132, 241);
+
+        }
+
+        .logoimg {
+            height: 50px;
+            width: auto;
+        }
+
+        .hearderul{
+            font-size: 23px;
+
+            display: flex;
+            gap: 50px;
+            color: white;
+            font-weight: bold;
+            list-style: none;
+        }
+
+        .headerli{
+            color: rgb(255, 255, 255);
+           
+        }
+
+        .headerli:hover {
+            color: rgb(245, 68, 68);
+
+        }
+        .profile{
+             font-size: 23px;
+              display: flex;
+            color: rgb(255, 255, 255);
+            font-weight: bold;
+            list-style: none;
+            margin-right:30px;
+
+
+        }
+        
+       .profile{
+            color: rgb(255, 255, 255);
+            transition: all 1s ease-in-out;
+        }
+
+       .profile:hover {
+            color: rgb(230, 144, 144);}
+   a{
+    text-decoration: none;
+   }
